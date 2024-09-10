@@ -17,6 +17,8 @@ Edited: 2024.07.29 AAJ
 
 	[[Source](source: https://www.entrust.com/knowledgebase/ssl/how-is-a-certificate-signing-request-csr-generated-for-apache-http-server-using-openssl)]
 
+[Source](source: https://www.entrust.com/knowledgebase/ssl/how-is-a-certificate-signing-request-csr-generated-for-apache-http-server-using-openssl)
+
 	SHA-2 signing algorithm:
 
 	Type the following command: 
