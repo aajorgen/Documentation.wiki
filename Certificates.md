@@ -15,8 +15,6 @@ Edited: 2024.07.29 AAJ
 1.	How to generate an empty Certificate Signing Request (CSR)
 --------------------------------------------------------------
 
-	[[Source](source: https://www.entrust.com/knowledgebase/ssl/how-is-a-certificate-signing-request-csr-generated-for-apache-http-server-using-openssl)]
-
 [Source](source: https://www.entrust.com/knowledgebase/ssl/how-is-a-certificate-signing-request-csr-generated-for-apache-http-server-using-openssl)
 
 	SHA-2 signing algorithm:
