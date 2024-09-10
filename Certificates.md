@@ -15,7 +15,7 @@ Edited: 2024.07.29 AAJ
 1.	How to generate an empty Certificate Signing Request (CSR)
 --------------------------------------------------------------
 
-[Source](source: https://www.entrust.com/knowledgebase/ssl/how-is-a-certificate-signing-request-csr-generated-for-apache-http-server-using-openssl)
+Source: <https://www.entrust.com/knowledgebase/ssl/how-is-a-certificate-signing-request-csr-generated-for-apache-http-server-using-openssl>
 
 	SHA-2 signing algorithm:
 
@@ -42,7 +42,7 @@ Edited: 2024.07.29 AAJ
 2.	Convert to different certificate formats
 --------------------------------------------
 
-	[https://cheapsslsecurity.com/p/convert-a-certificate-to-pem-crt-to-pem-cer-to-pem-der-to-pem/]
+Source: <https://cheapsslsecurity.com/p/convert-a-certificate-to-pem-crt-to-pem-cer-to-pem-der-to-pem/>
 
 	There are four basic ways to manipulate certificates — you can view, transform, combine, or extract them.
 	To transform one type of encoded certificate to anothernotepad — such as converting CRT to PEM, CER to PEM, 
@@ -64,7 +64,7 @@ Edited: 2024.07.29 AAJ
 3.	Export private key from pfx file
 ------------------------------------------------------------
 
-	[source: https://tecadmin.net/extract-private-key-and-certificate-files-from-pfx-file/]
+Source: <https://tecadmin.net/extract-private-key-and-certificate-files-from-pfx-file/>
 
 	openssl pkcs12 -in input.pfx -nocerts -nodes -out output.key
 
@@ -73,7 +73,7 @@ Edited: 2024.07.29 AAJ
 4.	Merge certificate public and private key to a PKCS#12(PFX) file
 ------------------------------------------------------------
 
-	[source: https://www.sysadmins.lv/blog-en/how-to-join-certificate-and-private-key-to-a-pkcs12pfx-file.aspx]
+Source: <https://www.sysadmins.lv/blog-en/how-to-join-certificate-and-private-key-to-a-pkcs12pfx-file.aspx>
 
 	After creating a new certificate, use this command to merge new certificate and the private key into a .pfx file.
 
